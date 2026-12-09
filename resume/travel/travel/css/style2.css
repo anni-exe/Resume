@@ -1,0 +1,585 @@
+@import url("https://fonts.googleapis.com/css2?family=Bad+Script&family=Delicious+Handrawn&family=Fira+Code&family=Montserrat&family=Space+Grotesk&family=Ubuntu:ital,wght@0,400;1,300&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+}
+html {
+  scroll-behavior: smooth;
+}
+#bg {
+  width: 100%;
+  height: 100vh;
+  background: url("../images/bg.jfif"), rgba(0, 0, 0, 0.55);
+  background-size: cover;
+  background-blend-mode: multiply;
+  position: relative;
+  overflow: hidden;
+}
+#content {
+  width: 95vw;
+  height: 10vh;
+
+  position: absolute;
+  top: 0%;
+  left: 0%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#logo img {
+  width: 5rem;
+  height: 5rem;
+  border-radius: 50%;
+  margin-left: 2rem;
+  margin-top: 2.5rem;
+}
+#nav_content ul {
+  display: flex;
+  color: white;
+  list-style: none;
+  /* margin-right: 1.5rem; */
+}
+
+#nav_content ul li {
+  margin: 0 1.2rem;
+  letter-spacing: 0.1rem;
+  font-family: "Ubuntu", sans-serif;
+  cursor: pointer;
+  transition: all 0.5s linear;
+}
+
+#nav_content ul li:hover {
+  color: rgb(255, 166, 11);
+  letter-spacing: 0.14rem;
+}
+#bg_content {
+  position: absolute;
+  top: 35%;
+  left: 40%;
+  text-align: center;
+}
+#bg_content h1 {
+  color: white;
+  font-family: arial;
+  font-size: 6rem;
+  font-family: "Delicious Handrawn", cursive;
+  letter-spacing: 0.5rem;
+}
+
+#bg_content p {
+  color: white;
+  font-family: arial;
+  font-size: 1rem;
+  margin-top: 1rem;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+#bg_content a {
+  background: white;
+  color: white;
+  font-family: "Space Grotesk", sans-serif;
+
+  font-size: 1rem;
+  text-decoration: none;
+  display: block;
+  width: 10rem;
+  height: 3rem;
+  margin-top: 7rem;
+  border: 2px solid goldenrod;
+  margin-left: 7.5rem;
+  border-radius: 2.5rem;
+  letter-spacing: 0.7rem;
+  padding: 1.5rem 0.5rem 0rem 1rem;
+  color: goldenrod;
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+  font-weight: bolder;
+  left: -2rem;
+}
+
+#bg_content a::after {
+  content: "";
+  padding: 1.5rem 0.5rem 0rem 1rem;
+  border-radius: 2.5rem;
+
+  position: absolute;
+  background: rgb(128, 69, 176);
+
+  width: 10rem;
+  height: 3rem;
+  top: 0rem;
+  left: 0;
+  transform: translateX(-100%);
+  transition: all 0.3s linear;
+  z-index: -1;
+}
+
+#bg_content a:hover::after {
+  transform: translateX(0%);
+}
+#features {
+  width: 100%;
+  height: 100%;
+  /* border: 1px solid black; */
+  /* background: green; */
+  z-index: 4;
+  display: flex;
+  justify-content: space-around;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+  scroll-behavior: smooth;
+}
+.features_card {
+  /* background: #000; */
+  width: 22rem;
+  height: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  text-align: center;
+  font-size: 1rem;
+  align-items: center;
+  margin-top: 7rem;
+  border-radius: 20px;
+  box-shadow: 0px 0px 14px 11px rgba(150, 150, 150, 0.24);
+}
+.features_card img {
+  width: 18rem;
+  height: 17rem;
+}
+.features_card p {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+}
+#features h1 {
+  position: absolute;
+  left: 41%;
+  font-size: 3vw;
+  margin-top: 1rem;
+  font-family: "ubuntu";
+}
+
+#places {
+  width: 84%;
+  height: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  margin: 2rem auto;
+}
+
+.place_card {
+  width: 20rem;
+  height: 14rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  text-align: center;
+  font-size: 1rem;
+  margin-top: 9rem;
+  border-radius: 35px;
+  box-shadow: 0px 16px 17px -2px rgba(48, 48, 48, 0.24);
+}
+
+.place_card img {
+  width: 20rem;
+  height: 14rem;
+  border-radius: 20px;
+}
+#places h1 {
+  position: absolute;
+  left: 36%;
+  font-size: 3vw;
+  margin-top: 4rem;
+  font-family: "ubuntu";
+}
+hr {
+  margin-top: 6rem;
+  opacity: 0.7;
+}
+#ourpop_places {
+  /* background: green; */
+  width: 74%;
+  height: 150vh;
+  display: grid;
+  grid-template-columns: 22rem 21rem 22rem;
+  grid-template-rows: 29rem 29rem 10rem;
+  column-gap: 3rem;
+  row-gap: 3rem;
+  margin: auto;
+}
+.pop_places_card {
+  /* width: 20rem;
+  height: 20rem; */
+  position: relative;
+  border-radius: 2rem;
+  overflow: hidden;
+  /* font-family: "fira Code"; */
+  letter-spacing: 0.7rem;
+  /* transition: all 1s linear; */
+  font-family: "Bad Script", cursive;
+}
+#pop_places_card1 {
+  grid-column: 1/3;
+}
+.pop_places_card img {
+  width: 20rem;
+  height: 17rem;
+  border-radius: 2rem;
+  transition: all 0.3s linear;
+  width: 22rem;
+  height: 29rem;
+  overflow: hidden;
+}
+
+#pop_places_card1 img {
+  border-radius: 2rem;
+  border-radius: 2rem;
+  width: 46rem;
+  height: 42rem;
+}
+
+.pop_places_card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: rgba(0, 0, 0, 0.55);
+  height: 100%;
+  width: 100%;
+  z-index: 2;
+  border-radius: 2rem;
+  transition: all 0.5s linear;
+}
+.pop_places_card p {
+  z-index: 2;
+}
+#pop_places_card1::before {
+  content: "Explore India";
+  position: absolute;
+  top: 10%;
+  left: 0%;
+  transform: translateX(-100%);
+  font-size: 3.5rem;
+  color: white;
+  font-weight: bolder;
+  z-index: 5;
+  transition: all 0.5s linear;
+  /* font-family: "Pacifico", cursive; */
+  letter-spacing: 0.7rem;
+  margin-left: 1rem;
+}
+
+#pop_places_card1:hover:before {
+  transform: translateX(0%);
+}
+
+#pop_places_card2::before {
+  content: "Visit Australia";
+  position: absolute;
+  top: 2%;
+  left: 0%;
+  transform: translateX(-100%);
+  font-size: 3rem;
+  color: white;
+  font-weight: bolder;
+  z-index: 5;
+  transition: all 0.5s linear;
+  letter-spacing: 0.5rem;
+  text-align: center;
+}
+
+#pop_places_card2:hover:before {
+  transform: translateX(0%);
+}
+
+#pop_places_card3::before {
+  content: "Watch in Argentina";
+  position: absolute;
+  top: 4%;
+  left: 1%;
+  transform: translateX(-100%);
+  font-size: 3rem;
+  color: white;
+  font-weight: bolder;
+  z-index: 5;
+  transition: all 0.5s linear;
+  letter-spacing: 0.3rem;
+  text-align: center;
+}
+
+#pop_places_card3:hover:before {
+  transform: translateX(0%);
+}
+
+#pop_places_card4::before {
+  content: "Paradise Maldives";
+  position: absolute;
+  top: 3%;
+  left: 1%;
+  transform: translateX(-100%);
+  font-size: 3rem;
+  color: white;
+  font-weight: bolder;
+  z-index: 5;
+  transition: all 0.5s linear;
+  letter-spacing: 0.3rem;
+  text-align: center;
+}
+
+#pop_places_card4:hover:before {
+  transform: translateX(0%);
+}
+
+#pop_places_card5::before {
+  content: "Adventure  Brazil";
+  position: absolute;
+  top: 10%;
+  left: 1%;
+  transform: translateX(-100%);
+  font-size: 3rem;
+  color: white;
+  font-weight: bolder;
+  z-index: 5;
+  transition: all 0.5s linear;
+  letter-spacing: 0.3rem;
+  text-align: center;
+}
+
+#pop_places_card5:hover:before {
+  transform: translateX(0%);
+}
+
+#pop_head {
+  width: 26vw;
+  margin: 5rem auto;
+  font-size: 3vw;
+  font-family: "ubuntu";
+  margin-bottom: 7rem;
+}
+#travel {
+  width: 70vw;
+  margin: 5vw auto;
+  height: 70vh;
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+}
+
+#book img {
+  width: 20rem;
+}
+#book {
+  width: 50%;
+  height: 80%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#book a {
+  width: 11vw;
+  height: 5vh;
+  border: 1px solid black;
+  border-radius: 3rem;
+  padding: 1rem;
+  margin: 1.7rem;
+  text-decoration: none;
+  font-family: "Space Grotesk", sans-serif;
+  background: #7ebcff;
+  transition: all 0.3s linear;
+}
+
+#book a:hover {
+  color: white;
+  background: purple;
+}
+
+#maps {
+  width: 50%;
+  height: 80%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#maps a {
+  width: 11rem;
+  height: 3vh;
+  border: 1px solid black;
+  border-radius: 3rem;
+  padding: 1rem;
+  /* margin: 1rem; */
+  text-decoration: none;
+  font-family: "Space Grotesk", sans-serif;
+  transition: all 0.3s linear;
+  background: #7ebcff;
+}
+#maps a:hover {
+  color: white;
+  background: purple;
+}
+#travel_head {
+  width: 28vw;
+  margin: 5rem auto;
+  margin-bottom: 7rem;
+  font-size: 3vw;
+  font-family: "ubuntu";
+}
+
+#places_head {
+  width: 30vw;
+  margin: 5rem auto -4rem auto;
+  font-size: 3vw;
+  font-family: "ubuntu";
+}
+
+#unique {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 5rem;
+}
+.unique_card {
+  width: 30%;
+  height: 50%;
+  align-self: center;
+  margin-left: 3vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-size: 1.5rem;
+  align-items: center;
+  font-family: "Space Grotesk", sans-serif;
+  letter-spacing: 0.3rem;
+
+  box-shadow: 2px 3px 15px 15px rgba(150, 150, 150, 0.28);
+
+  /* margin-bottom: 20rem; */
+  border-radius: 20px;
+}
+.unique_card img {
+  width: 18vw;
+  height: 35vh;
+}
+.unique_card p {
+  margin-bottom: 3rem;
+  margin-top: 1rem;
+}
+
+#unique_head {
+  width: 30vw;
+  margin: 5rem auto 4rem auto;
+  font-size: 3vw;
+  font-family: "ubuntu";
+  text-align: center;
+}
+
+#form {
+  width: 50%;
+  height: 100%;
+  margin: auto;
+}
+#form form {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  /* justify-content: space-between; */
+  align-items: center;
+}
+.form_input {
+  width: 50%;
+  height: 10%;
+  outline: none;
+  background: transparent;
+  /* border: none; */
+  border-bottom: 1px solid rgb(136, 136, 58);
+  margin-top: 2rem;
+  font-size: 1.2rem;
+  font-family: "fira Code";
+  letter-spacing: 0.2rem;
+  border: none;
+  outline: none;
+  border-bottom: 2px solid rgb(246, 158, 5);
+}
+#form_btn {
+  width: 8rem;
+  height: 2rem;
+  padding: 1rem;
+  padding-top: 0.2rem;
+  margin: 1rem;
+  background: wheat;
+  color: rgb(246, 158, 5);
+  font-size: 1.2rem;
+  font-family: "ubuntu";
+  border-radius: 10px;
+  letter-spacing: 0.3rem;
+  font-weight: bolder;
+  transition: all 0.3s linear;
+}
+#form_btn:hover {
+  background: rgb(246, 158, 5);
+  color: wheat;
+}
+#form h1 {
+  width: 30vw;
+  margin: 5rem auto 4rem auto;
+  font-size: 3vw;
+  font-family: "ubuntu";
+  text-align: center;
+}
+
+#sponsers {
+  width: 98vw;
+  height: 50vh;
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+}
+.sponsers_card {
+  width: 17%;
+  margin-top: 10rem;
+  height: 36%;
+}
+.sponsers_card img {
+  width: 101%;
+  height: 111%;
+}
+#sponsers_card2 img {
+  height: 119%;
+  margin-top: -1rem;
+}
+#sponsers_card3 img {
+  height: 80%;
+  margin-top: -1rem;
+}
+#sponsers_card4 img {
+  margin-top: 0.5rem;
+}
+
+#sponsers_card5 img {
+  margin-top: -1rem;
+}
+
+#sponsers_head {
+  width: 30vw;
+  margin: 5rem auto -2rem auto;
+  font-size: 3vw;
+  font-family: "ubuntu";
+  text-align: center;
+}
+footer {
+  background: rgba(0, 0, 0, 0.7);
+}
+
+footer div {
+  z-index: 2;
+}
